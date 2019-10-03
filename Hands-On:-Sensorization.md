@@ -7,9 +7,17 @@ This example is based in the sensorization of a process. For that we gonna simul
 
 The process that we want to develop is the following:
 
-**Sensor Simulator** -> **Moving Average** -> **MQTT Publisher** -> **MQTT Subscriber** -> **Influx DB Writer**
+**Sensor Simulator** -> **Moving Average** -> **MQTT Publisher** -> **MQTT Subscriber** -> **Influx DB**
 
 For that we gonna build a mini CPS, where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
+
+To develop this mini CPS are needed some extra resources: 1) MQTT Broker, that runs in your Raspberry Pi; 2) InfluxDB and Grafana Server (graphics visualization, alarms), that are running in an extra Raspberry Pi (192.168.0.115). The IP address and ports used by these applications are:
+
+| Applications    | IP Address    | Port   |
+| --------------- |:-------------:| ------:|
+| MQTT Broker     | (rasp_ip)     |   1883 |
+| InfluxDB        | 192.168.0.115 |   8086 |
+| Grafana Server  | 192.168.0.115 |   3000 |
 
 
 
