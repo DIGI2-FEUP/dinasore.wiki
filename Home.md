@@ -4,24 +4,27 @@ Welcome to the dinasore-ua wiki!
 
 ### Requirements
 
-* [[Python 3.6/3.7](https://www.python.org/downloads/)] or [[Docker](https://docs.docker.com/toolbox/toolbox_install_windows/)] - component needed to run the DINASORE image;
+* [[Python 3.6 or 3.7](https://www.python.org/downloads/)] - component needed to run the DINASORE project;
 * [[4DIAC-IDE](https://www.eclipse.org/4diac/en_dow.php)] - component needed to draw the graphic configuration, based in function blocks.
 
-### DINASORE Usage
+### DINASORE Installation 
+To install the DINASORE project using Python, you must use the following commands:
 
 ```bash
 git clone https://github.com/SYSTEC-FoF-FEUP/dinasore-ua.git
 
 cd dinasore-ua
+# Install the requirements
 pip install -r requirements.txt
 
+# OPTIONAL: takes approx. 1 min
 python tests/__init__.py
 
 # Default values: <ip_address>=localhost, <port_diac>=61499, <port_opc>=4840 and <log_level>=ERROR
 python core/main.py -a <ip_address> -p <port_diac> -u <port_opc> -l <log_level>
 ```
 
-### 4DIAC-IDE Usage
+### 4DIAC-IDE Installation 
 
 ## Resources
 
