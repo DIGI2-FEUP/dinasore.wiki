@@ -4,8 +4,8 @@ Welcome to the dinasore-ua wiki!
 
 ### Requirements
 
-* [[Python 3.6 or 3.7](https://www.python.org/downloads/)] - component needed to run the DINASORE project;
-* [[4DIAC-IDE](https://www.eclipse.org/4diac/en_dow.php)] - component needed to draw the graphic configuration, based in function blocks.
+* [[Python 3.6 or 3.7](https://www.python.org/downloads/)] - used to run the DINASORE project;
+* [[4DIAC-IDE](https://www.eclipse.org/4diac/en_dow.php)] - used to draw the graphic configuration.
 
 ### DINASORE Installation 
 To install the DINASORE project using Python, you must use the following commands:
