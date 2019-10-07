@@ -9,22 +9,24 @@ Based in that, the process that we want to develop is the following:
 
 For that we need to build a mini Cyber Physical System (CPS), where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
 
-To develop this mini CPS are needed some extra resources: 1) MQTT Broker, that runs in your Raspberry Pi and 2) InfluxDB and Grafana Server (graphics visualization, alarms), that are running in another Raspberry Pi.
+To develop this mini CPS are needed some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi.
 
-To build this solution we gonna use 5 different function blocks:
+To build this solution we need to use 5 different function blocks, each function is composed by 2 files (XML and Python), where in the **XML file** is defined the interface (input/output events, input/output variables) and in the **Python file** are coded the function block functionalities. 
 
-- Sensor Simulator [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.py)] - function block that simulates the sensor values according one offset;
-- Moving Average [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.py)] - function block that calculates the average of the last N values;
-- MQTT Publisher [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.py)] - function block that publishes a message with 2 values in the MQTT Broker;
-- MQTT Subscriber [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.py)] - function block that subscribes a message with 2 values from the MQTT Broker;
-- Influx DB Writer [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.py)] - function block that writes 2 values in a time series database.
+- **Sensor Simulator** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.py)] - function block that simulates the sensor values according one offset;
+- **Moving Average** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.py)] - function block that calculates the average of the last N values;
+- **MQTT Publisher** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.py)] - function block that publishes a message with 2 values in the MQTT Broker;
+- **MQTT Subscriber** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.py)] - function block that subscribes a message with 2 values from the MQTT Broker;
+- **Influx DB Writer** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.py)] - function block that writes 2 values in a time series database.
 
 ## Tutorial
 
-1. **Run the DINASORE** project in your computer using [these commands](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki#dinasore-installation).
+1. **Run** the **DINASORE** project in your computer using [these commands](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki#dinasore-installation);
 
-2. **Copy the .fbt files** from the [function blocks folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**) 
+2. **Copy** the **.fbt** files from the function blocks [DINASORE folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**), [info](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua#create-the-function-blocks-folder);
 
-3. Run the 4DIAC-IDE executable
+3. **Run** the **4DIAC-IDE** executable (**.../4diac-ide/4diac-ide**);
+
+
 
 
