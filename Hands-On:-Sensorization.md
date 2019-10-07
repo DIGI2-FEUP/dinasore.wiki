@@ -1,20 +1,30 @@
 ![sensor_arch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/sensor_arch.png)
 
-The sensorization example represents a typical industrial use case where is needed to monitor a process. For that we gonna simulate a sensor witch produces values with a certain range and offset, this values values are processed by a method (e.g. moving average) and them, both value and his moving average value are published in a MQTT Broker. In another machine are running 2 modules one subscribes the messages from the Broker and the other writes these messages in a time series database. For that we gonna use 5 function blocks:
+The sensorization example represents a typical industrial use case where is needed to monitor a certain process. For that we simulate a sensor witch produces values with a certain range and offset, these values are processed by a method (e.g. moving average) and them, both original value and his moving average are published in a MQTT Broker. 
+
+Another machine is responsible for the interface between the MQTT Broker and the Time Series Database (InfluxDB), where is stored all the data from the industrial process. For this interface is needed 1) subscribe the values from the MQTT Broker and 2) write using a remote client these values in the InfluxDB.
+Based in that, the process that we want to develop is the following:
+
+**Sensor Simulator** -> **Moving Average** -> **MQTT Publisher** -> **MQTT Subscriber** -> **Influx DB**
+
+For that we need to build a mini Cyber Physical System (CPS), where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
+
+To develop this mini CPS are needed some extra resources: 1) MQTT Broker, that runs in your Raspberry Pi and 2) InfluxDB and Grafana Server (graphics visualization, alarms), that are running in another Raspberry Pi.
+
+To build this solution we gonna use 5 different function blocks:
+
 - Sensor Simulator [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.py)] - function block that simulates the sensor values according one offset;
 - Moving Average [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.py)] - function block that calculates the average of the last N values;
 - MQTT Publisher [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.py)] - function block that publishes a message with 2 values in the MQTT Broker;
 - MQTT Subscriber [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.py)] - function block that subscribes a message with 2 values from the MQTT Broker;
 - Influx DB Writer [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.py)] - function block that writes 2 values in a time series database.
 
-The process that we want to develop is the following:
+## Tutorial
 
-**Sensor Simulator** -> **Moving Average** -> **MQTT Publisher** -> **MQTT Subscriber** -> **Influx DB**
+1. **Run the DINASORE** project in your computer using [these commands](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki#dinasore-installation).
 
-For that we gonna build a mini CPS, where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
+2. **Copy the .fbt files** from the [function blocks folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**) 
 
-To develop this mini CPS are needed some extra resources: 1) MQTT Broker, that runs in your Raspberry Pi and 2) InfluxDB and Grafana Server (graphics visualization, alarms), that are running in another Raspberry Pi.
-
-
+3. Run the 4DIAC-IDE executable
 
 
