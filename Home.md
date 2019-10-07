@@ -1,5 +1,10 @@
 Welcome to the dinasore-ua wiki!
 
+In this hands-on we gonna use the DINASORE and the 4DIAC-IDE to solve 2 different problems, one related with optimization algorithms and another related with device sensorization.
+
+* [Sensorization](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Hands-On:-Sensorization) - 
+* [Optimization](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Hands-On:-Optimization) - 
+
 ## Installation
 
 ### Requirements
@@ -23,12 +28,6 @@ python tests/__init__.py
 # Default values: <ip_address>=localhost, <port_diac>=61499, <port_opc>=4840 and <log_level>=ERROR
 python core/main.py -a <ip_address> -p <port_diac> -u <port_opc> -l <log_level>
 ```
-
-## Hands-On
-In this hands-on we gonna use the DINASORE and the 4DIAC-IDE to solve 2 different problems, one related with optimization algorithms and another related with device sensorization.
-
-* [Sensorization](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Hands-On:-Sensorization) - 
-* [Optimization](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Hands-On:-Optimization) - 
 
 ## Resources
 
