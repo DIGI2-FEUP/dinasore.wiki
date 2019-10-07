@@ -21,12 +21,20 @@ To build this solution we need to use 5 different function blocks, each function
 
 ## Tutorial
 
+0. **Connect** to the **SYSTEC-FoF_Collab** wifi network using the password **systec_collaborative** and check what is your IP address;
+
 1. **Run** the **DINASORE** project in your computer using [these commands](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki#dinasore-installation);
 
-2. **Copy** the **.fbt** files from the function blocks [DINASORE folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**), [info](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua#create-the-function-blocks-folder);
+2. **Copy** the **.fbt** files from the function blocks [DINASORE folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**) [info](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua#create-the-function-blocks-folder);
 
 3. **Run** the **4DIAC-IDE** executable (**.../4diac-ide/4diac-ide**);
 
+4. **Create** a new system using **File->New->New System**, call the new system e.g. SensHandsOn and click Finish;
 
+5. **Open** the **System Configuration** tab and drag and drop 2 **FORTE_PC** devices and 1 **Ethernet** segment;
+
+6. Change IP and names
+
+7. 
 
 
