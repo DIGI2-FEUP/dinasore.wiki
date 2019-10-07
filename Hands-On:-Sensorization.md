@@ -33,7 +33,11 @@ To build this solution we need to use 5 different function blocks, each function
 
 5. **Open** the **System Configuration** tab and drag and drop 2 **FORTE_PC** devices and 1 **Ethernet** segment;
 
+![drag_drop](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/sys_drag_drop.png)
+
 6. Change IP and names
+
+![drag_drop](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/system_complete1.png)
 
 7. 
 
