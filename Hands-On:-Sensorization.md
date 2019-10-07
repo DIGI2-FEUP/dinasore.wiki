@@ -25,18 +25,24 @@ To build this solution we need to use 5 different function blocks, each function
 
 1. **Run** the **DINASORE** project in your computer using [these commands](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki#dinasore-installation);
 
-2. **Copy** the **.fbt** files from the function blocks [DINASORE folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**) [info](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua#create-the-function-blocks-folder);
+2. **Copy** the **.fbt** files from the function blocks [DINASORE folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**) ([info](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua#create-the-function-blocks-folder));
 
 3. **Run** the **4DIAC-IDE** executable (**.../4diac-ide/4diac-ide**);
 
 4. **Create** a new system using **File->New->New System**, call the new system e.g. SensHandsOn and click Finish;
 
-5. **Open** the **System Configuration** tab and drag and drop 2 **FORTE_PC** devices and 1 **Ethernet** segment;
+5. **Open** the **System Configuration** tab and drag and drop 2 **FORTE_PC** devices and 1 **Ethernet** segment, from the Palette;
 
 ![drag_drop](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/system_configuration.png)
 
-6. Change IP and names
+6. **Change** the **IP addresses** and **component names** according with the machines that you have in the network;
 
-7. 
+7. Open the 'SensHandsOnApp' (FB Configuration) view using the left bar;
+
+8. **Drag&Drop** the function blocks from folder in the right Palette;
+
+![config](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_sensor.png)
+
+9. 
 
 
