@@ -13,11 +13,13 @@ To develop this mini CPS are needed some extra resources: 1) **MQTT Broker**, th
 
 To build this solution we need to use 5 different function blocks, each function is composed by 2 files (XML and Python), where in the **XML file** is defined the interface (input/output events, input/output variables) and in the **Python file** are coded the function block functionalities. 
 
-- **Sensor Simulator** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.py)] - function block that simulates the sensor values according one offset;
-- **Moving Average** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.py)] - function block that calculates the average of the last N values;
-- **MQTT Publisher** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.py)] - function block that publishes a message with 2 values in the MQTT Broker;
-- **MQTT Subscriber** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.py)] - function block that subscribes a message with 2 values from the MQTT Broker;
-- **Influx DB Writer** [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.py)] - function block that writes 2 values in a time series database.
+| Function Block | Resources | Description |
+| :------------: | :-------: | :---------- |
+| Sensor Simulator | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.py)] | simulates the sensor values according one offset |
+| Moving Average | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.py)] | calculates the average of the last N values |
+| MQTT Publisher | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.py)] | publishes a message with 2 values in the MQTT Broker |
+| MQTT Subscriber | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.py)] | subscribes a message with 2 values from the MQTT Broker |
+| Influx DB Writer | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.py)] | writes 2 values in a time series database |
 
 ## Tutorial
 
