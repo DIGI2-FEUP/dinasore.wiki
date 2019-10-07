@@ -1,6 +1,6 @@
 ![sensor_arch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/sensor_arch.png)
 
-The sensorization example represents a typical industrial use case where is needed to monitor a certain process. For that we simulate a sensor witch produces values with a certain range and offset, these values are processed by a method (e.g. moving average) and them, both original value and his moving average are published in a MQTT Broker. 
+The sensorization example represents a typical industrial use case where is needed to monitor a certain process. This way each one of you will simulate and integrate a sensor with a database, in the end we will see all the sensors data in a common dashboard. For that, each one simulates a sensor witch produces values with a certain range and offset, these values are processed by a method (e.g. moving average) and them, both original value and his moving average are published in a MQTT Broker. 
 
 Another machine is responsible for the interface between the MQTT Broker and the Time Series Database (InfluxDB), where is stored all the data from the industrial process. For this interface is needed 1) subscribe the values from the MQTT Broker and 2) write using a remote client these values in the InfluxDB.
 Based in that, the process that we want to develop is the following:
@@ -45,6 +45,8 @@ To build this solution we need to use 5 different function blocks, each function
 
 ![config](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_sensor.png)
 
-9. 
+9. **Connect** each event and variable, and specify the hard coded value for some variables (e.g. IP address, port, DB name);
+
+10. Each one of you must specify a **different offset** (e.g. multiples of 10) (simulator FB) and a **different measurement name** (different index) (InfluxDB FB), for better visualization of all the sensors in the Grafana dashboard;
 
 
