@@ -11,7 +11,7 @@ For that we need to build a mini Cyber Physical System (CPS), where the Sensor S
 
 ![network](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/network_handson.png)
 
-To develop this mini CPS are needed some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi.
+To develop this mini CPS are needed some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi. In the lab network 
 
 To build this solution we need to use 5 different function blocks, each function is composed by 2 files (XML and Python), where in the **XML file** is defined the interface (input/output events, input/output variables) and in the **Python file** are coded the function block functionalities. 
 
