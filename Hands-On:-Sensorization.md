@@ -9,6 +9,8 @@ Based in that, the process that we want to develop is the following:
 
 For that we need to build a mini Cyber Physical System (CPS), where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
 
+![network](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/network_handson.png)
+
 To develop this mini CPS are needed some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi.
 
 To build this solution we need to use 5 different function blocks, each function is composed by 2 files (XML and Python), where in the **XML file** is defined the interface (input/output events, input/output variables) and in the **Python file** are coded the function block functionalities. 
@@ -55,10 +57,11 @@ To build this solution we need to use 5 different function blocks, each function
 
 12. Change to the **Deploy View** (right corner icon);
 
-13. Select your configuration and click 'Deploy' to upload the configuration to the Smart Components.
+13. Select your configuration and click 'Deploy' to upload the configuration to the Smart Components;
 
 ![deploy](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/deploy.png)
 
+14. Now you are able to visualize the data from the sensors using the Grafana Dashboard. Open your browser and type the URL: **192.168.0.115:3000** (user:admin, password:admin);
 
-
+15. 
 
