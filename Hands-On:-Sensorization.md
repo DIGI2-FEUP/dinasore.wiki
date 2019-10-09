@@ -62,10 +62,24 @@ To build this solution we need to use 5 different function blocks, each function
 
 ![deploy](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/deploy.png)
 
-1. Now you are able to visualize the data from the sensors using the Grafana Dashboard. Open your browser and type the URL: **192.168.0.115:3000** (user:admin, password:admin);
+14. To **monitor** the system, change to the previous view, them right click on the project folder and select **Monitor System**. Now you can select witch variables you want to monitor, for that right click inside the variable and select **Watch**;
+
+![watch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/watch.png)
+
+15. To **stop** the monitoring process, right click in the project folder and select **Remove Watches** and unselect **Monitor System**;
+
+16. If you want to **reset** each component, right click in his name in the left bar and select **Delete all Resources**;
+
+17. Alternatively, you are able to visualize the data from the sensors using the Grafana Dashboard. Open your browser and type the URL: **192.168.0.115:3000** (user:admin, password:admin);
 
 ![grafana](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/grafana.png)
 
+18. In the Grafana page you are able to **plot** data columns from the InfluxDB, add alarms to the dashboard and use many other plugins;
+
+19. The URL **192.168.0.115:8083** allow you to manage the **administration options** of the **InfluxDB**, like search queries or add/delete databases;
+
 ![influxdb](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/influxdb.png)
+
+20. Finally, to check the data structure or monitor the process using **OPC-UA**, you can use the Prosys client, connecting to the component IP address at port 4840.
 
 ![opc-ua-prosys](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/opc-ua-prosys.png)
