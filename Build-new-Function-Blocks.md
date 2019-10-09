@@ -1,24 +1,22 @@
-In this section we gonna show how you develop a new function block and after that how you develop a new configuration and upload it to the network using the 4DIAC-IDE.
 To create a function block you need to develop 2 different files a **Python file** (used to code the function block processing modules) and a **XML file** (used to define the function block interface). 
 
-### Function Block Nomenclature
-To develop a new function block first we need to define the interface attributes that the function block uses. 
-That interface is composed by events and variables, both of them can be inputs or outputs. 
+## XML File
+The interface is composed by events and variables, both of them can be inputs or outputs. 
 The difference between an event and a variable is that the event triggers the execution of a certain functionality.
 
-Each function blocks has also a unique type that identifies it (FB type) (present in the 'FBType' tag), to organize a group of function blocks, it was created general categories.
+Each function blocks has also a unique type that identifies it (**FB type**) (present in the 'FBType' tag), to organize a group of function blocks, it was created **general categories**.
 You specify both of them inside the XML file. You must use also the FB type as name of the Python file (FB_TYPE_EXAMPLE.py) and the XML file (FB_TYPE_EXAMPLE.fbt)
 
 The category of the function block is present in the 'FBType' tag in the 'OpcUa' attribute.
 There are 4 different general categories of function blocks:
-* **DEVICE.SENSOR** - general category used to represent a sensor (e.g. temperature, voltage);
-* **SERVICE** - general category used to represent a processing module (e.g. moving average, normalization);
-* **POINT.STARTPOINT** - general category used to represent a protocol that receives data (e.g mqtt, http);
-* **POINT.ENDPOINT** - general category used to represent a protocol that sends data (e.g. mqtt, http).
+* **DEVICE.SENSOR** - represents a **sensor** (e.g. temperature, voltage);
+* **SERVICE** - represents a **processing module** (e.g. moving average, normalization);
+* **POINT.STARTPOINT** - represents a protocol that **receives data** (e.g mqtt, http);
+* **POINT.ENDPOINT** - represents a protocol that **sends data** (e.g. mqtt, http).
 
-#### Loop Function Blocks
-The **DEVICE.SENSOR** and the **POINT.STARTPOINT** automatically execute in loop, because they need to get data continuously both from sensors or protocols. 
-For that are used 2 default input events ('INIT' and 'READ') and 2 default output events ('INIT_O' and 'READ_O'), you only need to link connections in the 'READ_O' event because the others are trigger automatically by the DINASORE engine.
+### Loop Function Blocks
+The **DEVICE.SENSOR** and the **POINT.STARTPOINT** automatically **execute in loop**, because they need to get data continuously both from sensors or protocols. 
+For that are used 2 default input events (**INIT** and **READ**) and 2 default output events (**INIT_O** and **READ_O**), you only need to link connections in the READ_O event because the others are trigger automatically by the DINASORE engine.
 
 ```xml
 <FBType Name="FB_TYPE_EXAMPLE" OpcUa="POINT.STARTPOINT">
@@ -43,11 +41,11 @@ For that are used 2 default input events ('INIT' and 'READ') and 2 default outpu
 </FBType>
 ```
 
-To virtualize some variables, it is needed in the var declaration to specify the type of the 'OpcUa' attribute (OpcUa="Variable", OpcUa="Constant").
-It's also important to add in the events tag the variables that are related with them (e.g. READ_O event produces data related with the VAR_EXAMPLE ('With Var' tag)).
+To virtualize some variables, it is needed in the var declaration to specify the type of the **'OpcUa'** attribute (OpcUa=**"Variable"**, OpcUa=**"Constant"**).
+It's also important to add in the events tag the variables that are related with them (e.g. READ_O event produces data related with the VAR_EXAMPLE (**'With Var'** tag)).
 
-#### Trigger Function Blocks
-The **SERVICE** and the **POINT.ENDPOINT** general categories execute only when trigger by other function blocks. 
+### Trigger Function Blocks
+The **SERVICE** and the **POINT.ENDPOINT** general categories **execute only when trigger** by other function blocks. 
 They use also 4 default events, but in this case the name of the READ/READ_O events are replaced by RUN/RUN_O.
 
 ```xml
@@ -76,12 +74,12 @@ They use also 4 default events, but in this case the name of the READ/READ_O eve
 </FBType>
 ```
 
-In this case we have represented an OPC-UA method (check 'RUN' event attribute) for that it is need to use a OpcUa="Method" in the event tag. 
-The variables used by each method must be reference the method, in the variables tag (e.g OpcUa="Constant.RUN").
+In this case we have represented an OPC-UA method (check RUN event attribute) for that it is need to use a **OpcUa="Method"** attribute in the event tag. 
+The variables used by each method must be reference the method, in the variables tag (e.g OpcUa="Constant.**RUN**").
 
 For the **SERVICE** category you need to guarantee that the function block name (specified in the 4DIAC-IDE) is not the same as the function block type. 
 
-#### Python Code
+## Python Code
 The second step to make a function block is encapsulate the code that you develop, inside a Python class.
 1. First you must replace the class name (FB_NAME) by your new function block type.
 2. Implement the state machine (inside schedule method) that checks what event was received and them execute the respective method.
