@@ -12,5 +12,5 @@ In this wiki you can find some documentation about the DINASORE installation and
 * Tutorials
   * [Sensorization](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Hands-On:-Sensorization)
   * [Optimization](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Hands-On:-Optimization)
-
+* [Build new Function Blocks](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks)
 
