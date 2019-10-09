@@ -1,4 +1,6 @@
-To create a function block you need to develop 2 different files a **Python file** (used to code the function block processing modules) and a **XML file** (used to define the function block interface). 
+To create a function block you need to develop 2 different files:
+* [XML file](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks/_edit#xml-file) - used to define the function block interface;
+* [Python file](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks/_edit#python-file) - used to code the function block processing modules.
 
 ## XML File
 The interface is composed by events and variables, both of them can be inputs or outputs. 
@@ -79,7 +81,7 @@ The variables used by each method must be reference the method, in the variables
 
 For the **SERVICE** category you need to guarantee that the function block name (specified in the 4DIAC-IDE) is not the same as the function block type. 
 
-## Python Code
+## Python File
 The second step to make a function block is encapsulate the code that you develop, inside a Python class.
 1. First you must replace the class name (FB_NAME) by your new function block type.
 2. Implement the state machine (inside schedule method) that checks what event was received and them execute the respective method.
