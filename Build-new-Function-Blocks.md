@@ -109,11 +109,15 @@ class FB_TYPE_EXAMPLE:
             return [None, event_input_value, self.VAR2_EXAMPLE]
 ```
 
-You can find some good examples of function blocks examples in these links: 
-- MQTT Publisher [[XML](resources/function_blocks/MQTT_PUBLISHER.fbt)] [[Python](resources/function_blocks/MQTT_PUBLISHER.py)];
-- MQTT Subscriber [[XML](resources/function_blocks/MQTT_SUBSCRIBER.fbt)] [[Python](resources/function_blocks/MQTT_SUBSCRIBER.py)];
-- MQTT Publisher (2 Values) [[XML](resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](resources/function_blocks/MQTT_PUBLISHER_2.py)];
-- MQTT Subscriber (2 Values) [[XML](resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](resources/function_blocks/MQTT_SUBSCRIBER_2.py)];
-- Influx DB Writer (2 Values) [[XML](resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](resources/function_blocks/INFLUX_DB_2.py)];
-- Sensor Simulator [[XML](resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](resources/function_blocks/SENSOR_SIMULATOR.py)];
-- Moving Average [[XML](resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](resources/function_blocks/MOVING_AVERAGE.py)].
+## Examples
+
+| Function Block | Resources | Description |
+| :------------: | :-------: | :---------- |
+| Sensor Simulator | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.py)] | simulates the sensor values according one offset |
+| Moving Average | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.py)] | calculates the average of the last N values |
+| MQTT Publisher (1v) | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER.py)] | publishes a message with 1 value in the MQTT Broker |
+| MQTT Subscriber (1v) | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER.py)] | subscribes a message with 1 value from the MQTT Broker |
+| MQTT Publisher (2v) | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.py)] | publishes a message with 2 values in the MQTT Broker |
+| MQTT Subscriber (2v) | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.py)] | subscribes a message with 2 values from the MQTT Broker |
+| Influx DB Writer | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.py)] | writes 2 values in a time series database |
+
