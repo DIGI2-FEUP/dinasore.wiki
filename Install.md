@@ -20,15 +20,3 @@ python tests/__init__.py
 # Default values: <ip_address>=localhost, <port_diac>=61499, <port_opc>=4840 and <log_level>=ERROR
 python core/main.py -a <ip_address> -p <port_diac> -u <port_opc> -l <log_level>
 ```
-
-## Resources
-
-| IP Address    | Applications                 | Ports             |
-| ------------  | :--------------------------- | ----------------: |
-| 192.168.0.115 | InfluxDB, Grafana            | 8086, 3000        |
-| 192.168.0.116 | DINASORE+OPC-UA, MQTT Broker | 61499, 4840, 1883 |
-| 192.168.0.117 | DINASORE+OPC-UA, MQTT Broker | 61499, 4840, 1883 |
-| 192.168.0.118 | DINASORE+OPC-UA, MQTT Broker | 61499, 4840, 1883 |
-| 192.168.0.119 | DINASORE+OPC-UA, MQTT Broker | 61499, 4840, 1883 |
-| 192.168.0.120 | DINASORE+OPC-UA, MQTT Broker | 61499, 4840, 1883 |
-| 192.168.0.121 | DINASORE+OPC-UA, MQTT Broker | 61499, 4840, 1883 |
