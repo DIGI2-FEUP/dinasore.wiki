@@ -14,7 +14,7 @@ To install the DINASORE project using Python, you must use the following command
    * **-a**: the IP address 
    * **-p**: the 4DIAC-IDE port  
    * **-u**: the OPC-UA port 
-   * **-l**: the logging level witch could be **ERROR**, **WARN** or **INFO**.
+   * **-l**: the logging level witch could be **ERROR**, **WARN** or **INFO**
 
 ```bash
 git clone https://github.com/SYSTEC-FoF-FEUP/dinasore-ua.git
