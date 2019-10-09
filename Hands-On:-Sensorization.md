@@ -2,16 +2,17 @@
 
 The sensorization example represents a typical industrial use case where is needed to monitor a certain process. This way each one of you will simulate and integrate a sensor with a database, in the end we will see all the sensors data in a common dashboard. For that, each one simulates a sensor witch produces values with a certain range and offset, these values are processed by a method (e.g. moving average) and them, both original value and his moving average are published in a MQTT Broker. 
 
-Another machine is responsible for the interface between the MQTT Broker and the Time Series Database (InfluxDB), where is stored all the data from the process. For this interface is needed 1) subscribe the values from the MQTT Broker and 2) write using a remote client these values in the InfluxDB.
+Another machine is responsible for the interface between the MQTT Broker and the Time Series Database (InfluxDB), where is stored all the data from the process. For this interface is needed to subscribe the values from the MQTT Broker and them write these values in the InfluxDB, using a remote client.
 Based in that, the process that we want to develop is the following:
 
 **Sensor Simulator** -> **Moving Average** -> **MQTT Publisher** -> **MQTT Subscriber** -> **Influx DB**
 
-For that we need to build a mini Cyber Physical System (CPS), where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
+For that we build a mini Cyber Physical System (CPS), where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
 
 ![network](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/network_handson.png)
 
-To develop this mini CPS are needed some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi. In the lab network 
+To develop this mini CPS are used some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi. 
+Each one of you can use a Raspberry Pi from the lab network, the range of IP addresses goes from the 192.168.0.116 to the 192.168.0.123.
 
 To build this solution we need to use 5 different function blocks, each function is composed by 2 files (XML and Python), where in the **XML file** is defined the interface (input/output events, input/output variables) and in the **Python file** are coded the function block functionalities. 
 
@@ -61,7 +62,10 @@ To build this solution we need to use 5 different function blocks, each function
 
 ![deploy](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/deploy.png)
 
-14. Now you are able to visualize the data from the sensors using the Grafana Dashboard. Open your browser and type the URL: **192.168.0.115:3000** (user:admin, password:admin);
+1. Now you are able to visualize the data from the sensors using the Grafana Dashboard. Open your browser and type the URL: **192.168.0.115:3000** (user:admin, password:admin);
 
-15. 
+![grafana](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/grafana.png)
 
+![influxdb](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/influxdb.png)
+
+![opc-ua-prosys](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/opc-ua-prosys.png)
