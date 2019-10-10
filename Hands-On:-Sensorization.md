@@ -1,8 +1,7 @@
 ![sensor_arch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/sensor_arch.png)
 
-The sensorization example represents a typical industrial use case where is needed to monitor a certain process. This way each one of you will simulate and integrate a sensor with a database, in the end we will see all the sensors data in a common dashboard. For that, each one simulates a sensor witch produces values with a certain range and offset, these values are processed by a method (e.g. moving average) and them, both original value and his moving average are published in a MQTT Broker. 
-
-Another machine is responsible for the interface between the MQTT Broker and the Time Series Database (InfluxDB), where is stored all the data from the process. For this interface is needed to subscribe the values from the MQTT Broker and them write these values in the InfluxDB, using a remote client.
+The sensorization example represents a typical industrial use case where is needed to monitor a certain process. 
+To abstract this process, we will simulate and integrate a sensor with a database, at the end we will see the sensor data in a common dashboard. For that, each Raspberry Pi simulates a sensor witch produces values with a certain range and offset, these values are processed by a method (e.g. moving average) and them, both original value and his moving average are published in a MQTT Broker. Another machine is responsible for the interface between the MQTT Broker and the Time Series Database (InfluxDB), where is stored all the data from the process. For this interface is needed to subscribe the values from the MQTT Broker and them write these values in the InfluxDB, using a remote client.
 Based in that, the process that we want to develop is the following:
 
 **Sensor Simulator** -> **Moving Average** -> **MQTT Publisher** -> **MQTT Subscriber** -> **Influx DB**
@@ -11,7 +10,7 @@ For that we build a mini Cyber Physical System (CPS), where the Sensor Simulator
 
 ![network](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/network_handson.png)
 
-To develop this mini CPS are used some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi. 
+To develop this mini CPS are used some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi (IP:192.168.0.115). 
 Each one of you can use a Raspberry Pi from the lab network, the range of IP addresses goes from the 192.168.0.116 to the 192.168.0.123.
 
 To build this solution we need to use 5 different function blocks, each function is composed by 2 files (XML and Python), where in the **XML file** is defined the interface (input/output events, input/output variables) and in the **Python file** are coded the function block functionalities. 
@@ -30,7 +29,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 1. **Run** the **DINASORE** project in your computer using [these commands](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Install);
 
-2. **Copy** the **.fbt** files from the function blocks [DINASORE folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**) ([info](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua#create-the-function-blocks-folder));
+2. **Copy** the **.fbt** files from the function blocks [DINASORE folder](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks) to a new 4DIAC-IDE function blocks folder (**.../4diac-ide/typelibrary/(new_folder)**);
 
 3. **Run** the **4DIAC-IDE** executable (**.../4diac-ide/4diac-ide**);
 
@@ -44,13 +43,13 @@ To build this solution we need to use 5 different function blocks, each function
 
 7. Open the 'SensHandsOnApp' (FB Configuration) view using the left bar;
 
-8. **Drag&Drop** the function blocks from folder in the right Palette;
+8. **Drag&Drop** the function blocks from new folder in the right Palette;
 
 ![config](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_sensor.png)
 
 9. **Connect** each event and variable, and specify the hard coded value for some variables (e.g. IP address, port, DB name);
 
-10. Each one of you must specify a **different offset** (e.g. multiples of 10) (simulator FB) and a **different measurement name** (different index) (InfluxDB FB), for better visualization of all the sensors in the Grafana dashboard;
+10. Each one must specify 1) a **different offset** (e.g. multiples of 10) for the sensor simulator function block, 2) a **different measurement name** (different index) (InfluxDB FB), for better visualization of all the sensors in the Grafana dashboard and 3) change the name of the moving average method to MOVING_AVERAGE_1;
 
 11. **Map** each function block to a network component (e.g. right click on function block them select Map to...->FORTE_PC->RASP_COMP);
 
