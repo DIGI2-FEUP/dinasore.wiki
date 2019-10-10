@@ -41,7 +41,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 6. **Change** the **IP addresses** and **component names** according with the machines that you have in the network;
 
-7. Open the 'SensHandsOnApp' (FB Configuration) view using the left bar;
+7. **Double click** on the 'SensHandsOnApp' (FB Configuration) view using the left bar;
 
 8. **Drag&Drop** the function blocks from new folder in the right Palette;
 
@@ -49,7 +49,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 9. **Connect** each event and variable, and specify the hard coded value for some variables (e.g. IP address, port, DB name);
 
-10. Each one must specify 1) a **different offset** (e.g. multiples of 10) for the sensor simulator function block, 2) a **different measurement name** (different index) (InfluxDB FB), for better visualization of all the sensors in the Grafana dashboard and 3) change the name of the moving average method to MOVING_AVERAGE_1;
+10. Each one must specify 1) a **different offset** (e.g. multiples of 10) for the sensor simulator function block and 2) a **different measurement name** (different index) (InfluxDB FB), for better visualization of all the sensors in the Grafana dashboard;
 
 11. **Map** each function block to a network component (e.g. right click on function block them select Map to...->FORTE_PC->RASP_COMP);
 
