@@ -3,11 +3,11 @@ To create a function block you need to develop 2 different files:
 * [Python file](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks/_edit#python-file) - used to code the function block processing modules.
 
 ## XML File
-The interface is composed by events and variables, both of them can be inputs or outputs. 
-The difference between an event and a variable is that the event triggers the execution of a certain functionality.
+The function block interface is composed by 1) events and 2) variables, both of them can be both inputs and outputs. 
+The difference between an event and a variable is that the event triggers the execution of a certain functionality and variables are used to exchange data like any ordinary function in your C#, Python ou Java code.
 
-Each function blocks has also a unique type that identifies it (**FB type**) (present in the 'FBType' tag), to organize a group of function blocks, it was created **general categories**.
-You specify both of them inside the XML file. You must use also the FB type as name of the Python file (FB_TYPE_EXAMPLE.py) and the XML file (FB_TYPE_EXAMPLE.fbt)
+Each function block has also a unique type that identifies it (**FB type**) (present in the 'FBType' tag), to organize a group of function blocks we have created some **general categories**.
+You can specify both of them inside the XML file. You must use also the FB type as name of the Python file (FB_TYPE_EXAMPLE.py) and the XML file (FB_TYPE_EXAMPLE.fbt)
 
 The category of the function block is present in the 'FBType' tag in the 'OpcUa' attribute.
 There are 4 different general categories of function blocks:
