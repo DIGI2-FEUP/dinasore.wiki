@@ -6,8 +6,8 @@ To create a function block you need to develop 2 different files:
 The function block interface is composed by 1) events and 2) variables, both of them can be both inputs and outputs. 
 The difference between an event and a variable is that the event triggers the execution of a certain functionality and variables are used to exchange data like any ordinary function in your C#, Python ou Java code.
 
-Each function block has also a unique type that identifies it (**FB type**) (present in the 'FBType' tag), to organize a group of function blocks we have created some **general categories**.
-You can specify both of them inside the XML file. You must use also the FB type as name of the Python file (FB_TYPE_EXAMPLE.py) and the XML file (FB_TYPE_EXAMPLE.fbt)
+Each function block has also a unique type that identifies it (**FB type**) (present in the 'FBType' tag, e.g. Moving Average or Sensor Simulator), and a specific **general categories** to organize a group of function blocks. As an example, according to the specific behavior of your function block, you might choose the category **DEVICE.SENSOR** (if you FB is acquiring and providing data) or a **SERVICE** that represents a Moving Average or Normalization function. Moreover, each function block should be seen as a "module" that can be instantiated as many times you want. So, if you have three Moving Average function blocks in your configuration, you have three instances of FB Type "MOVING_AVERAGE" and general category **SERVICE**.
+You can specify both FB Type and general category inside the XML file. You must use also the FB type as name of the Python file (FB_TYPE_EXAMPLE.py) and the XML file (FB_TYPE_EXAMPLE.fbt)
 
 The category of the function block is present in the 'FBType' tag in the 'OpcUa' attribute.
 There are 4 different general categories of function blocks:
