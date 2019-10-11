@@ -43,7 +43,7 @@ For that are used 2 default input events (**INIT** and **READ**) and 2 default o
 </FBType>
 ```
 
-To virtualize some variables, it is needed in the var declaration to specify the type of the **'OpcUa'** attribute (OpcUa=**"Variable"**, OpcUa=**"Constant"**).
+To virtualize some variables, it is needed in the *InputVars* and *OutputVars* declaration to specify the type of the **'OpcUa'** attribute (OpcUa=**"Variable"**, OpcUa=**"Constant"**).
 It's also important to add in the events tag the variables that are related with them (e.g. READ_O event produces data related with the VAR_EXAMPLE (**'With Var'** tag)).
 
 ### Trigger Function Blocks
