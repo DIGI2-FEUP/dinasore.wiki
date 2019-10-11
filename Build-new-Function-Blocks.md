@@ -46,7 +46,9 @@ For that are used 2 default input events (**INIT** and **READ**) and 2 default o
 To virtualize some variables, it is needed in the *InputVars* and *OutputVars* declaration to specify the type of the **'OpcUa'** attribute (OpcUa=**"Variable"**, OpcUa=**"Constant"**).
 It's also important to add in the events tag the variables that are related with them (e.g. READ_O event produces data related with the VAR_EXAMPLE (**'With Var'** tag)).
 
-### Trigger Function Blocks
+### Trigger Function Blocks with OPC-UA
+Before we start this sub-section, you be aware by now that all function blocks have an automatic representation in OPC-UA. This OPC-UA representation is mainly focused on providing information and data to outside information systems, such as MES and ERPs. However, in order to perform a bi-directional communication, it should be also possible to send some information to the DINASORE. This can be achieved by creating a "Method" that can be called by outside apps and send data via the arguments of this "Method".
+
 The **SERVICE** and the **POINT.ENDPOINT** general categories **execute only when triggered** by other function blocks. 
 They use also 4 default events, but in this case the name of the READ/READ_O events are replaced by RUN/RUN_O.
 
@@ -76,13 +78,12 @@ They use also 4 default events, but in this case the name of the READ/READ_O eve
 </FBType>
 ```
 
-In this case we have represented an OPC-UA method (check RUN event attribute) for that it is need to use a **OpcUa="Method"** attribute in the event tag. 
-The variables used by each method must be reference the method, in the variables tag (e.g OpcUa="Constant.**RUN**").
+In this case we have created an OPC-UA method (associated with the RUN event attribute) by adding **OpcUa="Method"** attribute in the event tag. The variables used by each method, both inputs and outputs, must be defined *InputVars* and *OutputVars* with the variables tag (e.g OpcUa="Constant.**RUN**").
 
-For the **SERVICE** category you need to guarantee that the function block name (specified in the 4DIAC-IDE) is not the same as the function block type. 
+For the **SERVICE** category you need to guarantee that the function block name (specified in the 4DIAC-IDE) is not the same as the function block type.
 
 ## Python File
-The second step to make a function block is encapsulate the code that you develop, inside a Python class.
+The second step to make a function block is to encapsulate the code that you develop, inside a Python class.
 1. First you must replace the class name (FB_NAME) by your new function block type.
 2. Implement the state machine (inside schedule method) that checks what event was received and them execute the respective method.
 3. Specify the returned attributes (output_events and output_variables) according to the order specified in the definition file.
