@@ -33,13 +33,13 @@ To build this solution we need to use 5 different function blocks, each function
 
 4. **Create** a new system using **File->New->New System**, call the new system e.g. SensHandsOn and click Finish;
 
-5. **Open** the **System Configuration** tab and drag and drop **2 FORTE_PC** devices and **1 Ethernet** segment, from the Palette;
+5. **Open** the **System Configuration** tab and drag and drop **1 FORTE_PC** devices and **1 Ethernet** segment, from the Palette;
 
 ![drag_drop](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/system_sensor_easy.png)
 
 6. **Change** the **IP addresses** and **component names** according with the machines that you have in the network;
 
-7. **Double click** on the 'SensHandsOnApp' (FB Configuration) view using the left bar;
+7. **Double click** on the App View using the left bar;
 
 8. **Drag&Drop** the function blocks from new folder in the right Palette;
 
@@ -51,7 +51,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 11. **Map** each function block to a network component (e.g. right click on function block them select Map to...->FORTE_PC->RASP_COMP);
 
-![conf_complete](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_complete.png)
+![conf_complete](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_sensor_easy.png)
 
 12. Change to the **Deploy View** (right corner icon or *Window->Perspective->Open Perspective->Deployment*);
 
@@ -61,7 +61,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 14. To **monitor** the system, change to the previous view, them right click on the project folder and select **Monitor System**. Now you can select witch variables you want to monitor, for that right click inside the variable and select **Watch**;
 
-![watch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/watch.png)
+![watch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_sensor_easy_watch.png)
 
 15. To **stop** the monitoring process, right click in the project folder and select **Remove Watches** and unselect **Monitor System**;
 
