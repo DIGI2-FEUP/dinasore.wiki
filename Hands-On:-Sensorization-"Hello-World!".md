@@ -1,14 +1,14 @@
-![sensor_arch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/sensor_arch.png)
+![sensor_arch](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/partial_architecture.png)
 
 The sensorization example represents a typical industrial use case where is needed to monitor a certain process. 
 To abstract this process, we will simulate and integrate a sensor with a database, at the end we will see the sensor data in a common dashboard. For that, each Raspberry Pi simulates a sensor witch produces values with a certain range and offset, these values are processed by a method (e.g. moving average) and them, both original value and his moving average are published in a MQTT Broker. Another machine is responsible for the interface between the MQTT Broker and the Time Series Database (InfluxDB), where is stored all the data from the process. For this interface is needed to subscribe the values from the MQTT Broker and them write these values in the InfluxDB, using a remote client.
 Based in that, the process that we want to develop is the following:
 
-**Sensor Simulator** -> **Moving Average** -> **MQTT Publisher** -> **MQTT Subscriber** -> **Influx DB**
+**Sensor Simulator** -> **Moving Average** -> **Influx DB Writer**
 
 For that we build a mini Cyber Physical System (CPS), where the Sensor Simulator, the Moving Average and the MQTT Publisher function blocks are running in a **Raspberry Pi** and the MQTT Subscriber and the Influx DB Writer are running in your **PC**.
 
-![network](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/network_handson.png)
+![network](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/partial_network.png)
 
 To develop this mini CPS are used some extra resources: 1) **MQTT Broker**, that runs in **your** Raspberry Pi and 2) **InfluxDB** and **Grafana Server** (graphics visualization, alarms), that are running in **another** Raspberry Pi (IP:192.168.0.115). 
 Each one of you can use a Raspberry Pi from the lab network, the range of IP addresses goes from the 192.168.0.116 to the 192.168.0.123.
@@ -19,8 +19,6 @@ To build this solution we need to use 5 different function blocks, each function
 | :------------: | :-------: | :---------- |
 | Sensor Simulator | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/SENSOR_SIMULATOR.py)] | simulates the sensor values according one offset |
 | Moving Average | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MOVING_AVERAGE.py)] | calculates the average of the last N values |
-| MQTT Publisher | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_PUBLISHER_2.py)] | publishes a message with 2 values in the MQTT Broker |
-| MQTT Subscriber | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/MQTT_SUBSCRIBER_2.py)] | subscribes a message with 2 values from the MQTT Broker |
 | Influx DB Writer | [[XML](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.fbt)] [[Python](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/tree/master/resources/function_blocks/INFLUX_DB_2.py)] | writes 2 values in a time series database |
 
 ## Tutorial
