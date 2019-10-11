@@ -55,7 +55,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 ![conf_complete](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_complete.png)
 
-12. Change to the **Deploy View** (right corner icon);
+12. Change to the **Deploy View** (right corner icon or *Window->Perspective->Open Perspective->Deployment*);
 
 13. Select your configuration and click 'Deploy' to upload the configuration to the Smart Components;
 
