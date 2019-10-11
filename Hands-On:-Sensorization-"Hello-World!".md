@@ -43,7 +43,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 8. **Drag&Drop** the function blocks from new folder in the right Palette;
 
-![config](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_sensor.png)
+![config](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/configuration_sensor_easy_unmaped.png)
 
 9. **Connect** each event and variable, and specify the hard coded value for some variables (e.g. IP address, port, DB name);
 
