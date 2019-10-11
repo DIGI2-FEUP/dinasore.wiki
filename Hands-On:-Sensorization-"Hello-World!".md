@@ -35,7 +35,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 5. **Open** the **System Configuration** tab and drag and drop **2 FORTE_PC** devices and **1 Ethernet** segment, from the Palette;
 
-![drag_drop](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/system_configuration.png)
+![drag_drop](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/system_sensor_easy.png)
 
 6. **Change** the **IP addresses** and **component names** according with the machines that you have in the network;
 
