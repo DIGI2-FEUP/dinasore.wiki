@@ -57,7 +57,7 @@ To build this solution we need to use 5 different function blocks, each function
 
 13. Select your configuration and click 'Deploy' to upload the configuration to the Smart Components;
 
-![deploy](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/deploy.png)
+![deploy](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/blob/master/resources/images/deployment_sensor_easy.png)
 
 14. To **monitor** the system, change to the previous view, them right click on the project folder and select **Monitor System**. Now you can select witch variables you want to monitor, for that right click inside the variable and select **Watch**;
 
