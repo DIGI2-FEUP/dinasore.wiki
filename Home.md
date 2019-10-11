@@ -8,7 +8,8 @@ In this wiki you can find some documentation about the DINASORE installation and
 
 ## Content
 
-* [Install](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/2.-Install)
+* [Install](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/1.-Install)
+* [Function Blocks and 4DIAC-IDE](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/2.-Function-Blocks-and-4DIAC)
 * Tutorials
   * [Sensorization - "Hello World!"](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/3.1.-Hands-On:-Sensorization-%22Hello-World!%22)
   * [Sensorization - CPS](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/3.2.-Hands-On:-Sensorization)
