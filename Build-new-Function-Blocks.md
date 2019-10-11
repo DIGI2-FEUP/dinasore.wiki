@@ -47,7 +47,7 @@ To virtualize some variables, it is needed in the *InputVars* and *OutputVars* d
 It's also important to add in the events tag the variables that are related with them (e.g. READ_O event produces data related with the VAR_EXAMPLE (**'With Var'** tag)).
 
 ### Trigger Function Blocks
-The **SERVICE** and the **POINT.ENDPOINT** general categories **execute only when trigger** by other function blocks. 
+The **SERVICE** and the **POINT.ENDPOINT** general categories **execute only when triggered** by other function blocks. 
 They use also 4 default events, but in this case the name of the READ/READ_O events are replaced by RUN/RUN_O.
 
 ```xml
