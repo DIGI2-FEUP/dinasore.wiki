@@ -1,6 +1,6 @@
 To create a function block you need to develop 2 different files:
-* [XML file](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks/_edit#xml-file) - used to define the function block interface;
-* [Python file](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks/_edit#python-file) - used to code the function block processing modules.
+* [XML file](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks/#xml-file) - used to define the function block interface;
+* [Python file](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/Build-new-Function-Blocks/#python-file) - used to code the function block processing modules.
 
 ## XML File
 The function block interface is composed by 1) events and 2) variables, both of them can be both inputs and outputs. 
