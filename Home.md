@@ -19,3 +19,4 @@ In this wiki you can find some documentation about the DINASORE installation and
   * [Painting Area Simulation](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/5.1.-Painting-Area-Simulation)
   * Industrial Sensorization using Modbus
   * Universal Robots and 3D printed Gripper Control
+  * Anomaly Detection in a Servo Motor Robotic Arm
