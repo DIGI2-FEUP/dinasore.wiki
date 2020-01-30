@@ -20,3 +20,8 @@ In this wiki you can find some documentation about the DINASORE installation and
   * Industrial Sensorization using Modbus
   * Universal Robots and 3D printed Gripper Control
   * Anomaly Detection in a Servo Motor Robotic Arm
+
+## Architecture
+The general architecture contains devices, who execute a DINASORE instance, and a remote Graphical User Interface, where the user draw its function block configuration and deploys it to the devices network.
+
+![arch](https://github.com/DIGI2-FEUP/dinasore-ua/blob/master/resources/images/din_arch.png)
