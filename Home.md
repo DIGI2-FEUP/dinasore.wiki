@@ -6,7 +6,6 @@ The principal advantage of this platform is the redistribution of the running mo
 
 In this wiki you can find some documentation about the DINASORE installation and some tutorials showing how to use it. The first tutorial is based in the **sensorization** of a industrial process, simulating sensors and integrating them with a database, the second tutorial uses optimization algorithms to find the best solutions for the **energy efficiency** problem. 
 
-<!--
 ## Content
 
 * [Install](https://github.com/SYSTEC-FoF-FEUP/dinasore-ua/wiki/1.-Install)
@@ -22,4 +21,3 @@ In this wiki you can find some documentation about the DINASORE installation and
   * Universal Robots and 3D printed Gripper Control
   * Anomaly Detection in a Servo Motor Robotic Arm
 
--->
