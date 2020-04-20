@@ -24,6 +24,5 @@ In this Wiki, you can find some documentation about the DINASORE installation an
   * Industrial Sensorization using Modbus
   * Universal Robots and 3D printed Gripper Control
   * Anomaly Detection in a Servo Motor Robotic Arm
-* Function Block Libraries
 
 
