@@ -17,11 +17,3 @@ In this Wiki, you can find some documentation about the DINASORE installation an
   * [Sensorization - "Hello World!"](../../wiki/3.1.-Hands-On:-Sensorization-%22Hello-World!%22)
   * [Sensorization - Distributed CPS](../../wiki/3.2.-Hands-On:-Sensorization)
   * [Optimization](../../wiki/3.3.-Hands-On:-Optimization)
-* Use Cases
-  * [Painting Area Simulation](../../wiki/5.1.-Painting-Area-Simulation)
-  * [Assembly Area Simulation](../../wiki/4.2.-Assembly-Area-Simulation)
-  * [Sensor Actuator Control System](../../wiki/5.-Sensor-Actuator-Control-System)
-  * Industrial Sensorization using Modbus
-  * Universal Robots and 3D printed Gripper Control
-  * Anomaly Detection in a Servo Motor Robotic Arm
-
