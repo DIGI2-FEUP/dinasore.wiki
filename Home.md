@@ -8,12 +8,12 @@ In this Wiki, you can find some documentation about the DINASORE installation an
 
 ## Content
 
-* [Install](../../wiki/1.-Install)
-* [Function Blocks and 4DIAC-IDE](../../wiki/2.-Function-Blocks-and-4DIAC)
-* [Build new Function Blocks](../../wiki/4.-Build-new-Function-Blocks)
-* [OPC-UA Data Model](../../wiki/2.3.-OPC-UA-Data-Model)
-* [Behavioral Anomaly Detection](../../wiki/2.2.-Behavioral-Anomaly-Detection-functionality)
+* [Install](../wiki/1.-Install)
+* [Function Blocks and 4DIAC-IDE](../wiki/2.-Function-Blocks-and-4DIAC)
+* [Build new Function Blocks](../wiki/4.-Build-new-Function-Blocks)
+* [OPC-UA Data Model](../wiki/2.3.-OPC-UA-Data-Model)
+* [Behavioral Anomaly Detection](../wiki/2.2.-Behavioral-Anomaly-Detection-functionality)
 * Tutorials
-  * [Sensorization - "Hello World!"](../../wiki/3.1.-Hands-On:-Sensorization-%22Hello-World!%22)
-  * [Sensorization - Distributed CPS](../../wiki/3.2.-Hands-On:-Sensorization)
-  * [Optimization](../../wiki/3.3.-Hands-On:-Optimization)
+  * [Sensorization - "Hello World!"](../wiki/3.1.-Hands-On:-Sensorization-%22Hello-World!%22)
+  * [Sensorization - Distributed CPS](../wiki/3.2.-Hands-On:-Sensorization)
+  * [Optimization](../wiki/3.3.-Hands-On:-Optimization)
