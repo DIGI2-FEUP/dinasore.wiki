@@ -15,5 +15,5 @@ In this Wiki, you can find some documentation about the DINASORE installation an
 * [Behavioral Anomaly Detection](2.2.-Behavioral-Anomaly-Detection-functionality)
 * Tutorials
   * [Sensorization - "Hello World!"](3.1.-Hands-On:-Sensorization-"Hello-World!")
-* [Sensorization - Distributed CPS](3.2.-Hands-On:-Distributed-Sensorization)
+  * [Sensorization - Distributed CPS](3.2.-Hands-On:-Distributed-Sensorization)
   * [Optimization](3.3.-Hands-On:-Optimization)
