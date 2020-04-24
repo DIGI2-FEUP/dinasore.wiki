@@ -10,10 +10,10 @@ In this Wiki, you can find some documentation about the DINASORE installation an
 
 * [Install](1.-Install)
 * [Function Blocks and 4DIAC-IDE](2.-Function-Blocks-and-4DIAC)
-* [Build new Function Blocks](4.-Build-new-Function-Blocks)
+* [Build new Function Blocks](2.1.-Build-new-Function-Blocks)
 * [OPC-UA Data Model](2.3.-OPC-UA-Data-Model)
 * [Behavioral Anomaly Detection](2.2.-Behavioral-Anomaly-Detection-functionality)
 * Tutorials
   * [Sensorization - "Hello World!"](3.1.-Hands-On:-Sensorization-"Hello-World!")
-  * [Sensorization - Distributed CPS](3.2.-Hands-On:-Distributed-Sensorization)
+* [Sensorization - Distributed CPS](3.2.-Hands-On:-Distributed-Sensorization)
   * [Optimization](3.3.-Hands-On:-Optimization)
