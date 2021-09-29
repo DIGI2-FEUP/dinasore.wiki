@@ -17,3 +17,4 @@ In this Wiki, you can find some documentation about the DINASORE installation an
   * [Sensorization: "Hello World!"](../wiki/3.1.-Hands-On:-Sensorization-"Hello-World!")
   * [Sensorization: Distributed CPS](../wiki/3.2.-Hands-On:-Distributed-Sensorization)
   * [Optimization](../wiki/3.3.-Hands-On:-Optimization)
+  * [OPC-UA: Generating and calling methods](../wiki/3.4.-Hands-On:-OPC-UA-Generating-and-calling-methods)
