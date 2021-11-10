@@ -1,16 +1,15 @@
 ![logo](images/logo.png)
 
-**D**ynamic **IN**telligent **A**rchitecture for **S**oftware and M**O**dular **RE**configuration - **DINASORE** - is a distributed platform that runs at the fog computing level, enabling the pre-processing of data using algorithms, that are encapsulated inside modules, i.e. Function Blocks (FBs).
+**D**ynamic **IN**telligent **A**rchitecture for **S**oftware and M**O**dular **RE**configuration - **DINASORE** - is a distributed platform that enables reconfiguration of **Cyber-Physical System** (CPS). The DINASORE platform allows the implementation of Function Block (FB) based pipelines for sensor integration, data processing, and systems control. The FBs are implemented in Python and can be redistributed across the DINASORE nodes. The DINASORE uses the **4DIAC-IDE** as graphical user interface (GUI) implementing the **IEC61499** standards. This version is targeted to the **Industry 4.0** applications, for that, it also uses the **OPC-UA** protocol to allow communication with the other industrial components.
 
-The principal advantage of this platform is the redistribution of the running modules across a **Cyber-Physical System** (CPS). So the user can develop their own code, in Python, and then upload it to the different DINASORE nodes in the CPS. To draw the system it's used the **4DIAC-IDE** which is according the **IEC61499** standards. This version is targeted to the **Industry4.0** applications, for that, it also uses the **OPC-UA** protocol to allow communication with the other industrial components.
+In this Wiki, you can find some documentation about the DINASORE installation and some tutorials showing how to use it. 
 
-In this Wiki, you can find some documentation about the DINASORE installation and some tutorials showing how to use it. The first tutorial is based in the **sensorization** of an industrial process, simulating sensors and integrating them with a database, the second tutorial uses optimization algorithms to find the best solutions for the **energy efficiency** problem. 
-
-## Content
+## Contents
 
 * [Install](../wiki/1.-Install)
 * [Function Blocks and 4DIAC-IDE](../wiki/2.-Function-Blocks-and-4DIAC)
 * [Build new Function Blocks](../wiki/2.1.-Build-new-Function-Blocks)
+* [Function Blocks Repository](https://github.com/DIGI2-FEUP/dinasore_function_blocks)
 * [OPC-UA Data Model](../wiki/2.3.-OPC-UA-Data-Model)
 * [Behavioral Anomaly Detection](../wiki/2.2.-Behavioral-Anomaly-Detection-functionality)
 * [Tutorials Resume](../wiki/3.-Tutorials-Resume)
@@ -18,3 +17,28 @@ In this Wiki, you can find some documentation about the DINASORE installation an
   * [Sensorization: Distributed CPS](../wiki/3.2.-Hands-On:-Distributed-Sensorization)
   * [Optimization](../wiki/3.3.-Hands-On:-Optimization)
   * [OPC-UA: Generating and calling methods](../wiki/3.4.-Hands-On:-OPC-UA-Generating-and-calling-methods)
+
+## Other Resources
+
+* [Medium Article](https://medium.com/@jrffmatias/dinasore-a-tool-for-distributed-function-block-based-systems-f2613a37e1ca)
+* [DIGI2 Summer Intership Youtube Presentation](https://www.youtube.com/watch?v=OXgMPQflZSA&t=45s)
+* [SAM IoT Paper](http://ceur-ws.org/Vol-2739/paper_9.pdf)
+* [SAM IoT Presentation](https://events.eclipse.org/2020/sam-iot/presentations/M1-Presentation.pdf)
+* [SAM IoT Youtube Presentation](https://www.youtube.com/watch?v=wiOu3vu0_tk)
+
+## Citations
+
+Please use the following citation, or the BibTex entry (if you are using LaTex) for citation purposes:
+
+- E. Pereira, J. Reis, and G. Gonçalves, “DINASORE: A Dynamic Intelligent Reconfiguration Tool for Cyber-Physical Production Systems,” in Eclipse Conference on Security, Artificial Intelligence, and Modeling for the Next Generation Internet of Things (Eclipse SAM IoT), 2020, pp. 63–71, [Online]. Available: http://ceur-ws.org/Vol-2739/#paper_9.
+
+```
+@inproceedings{pereira2020dinasore,
+    title = {DINASORE: A Dynamic Intelligent Reconfiguration Tool for Cyber-Physical Production Systems},
+    author={Pereira, Eliseu and Reis, Joao and Gon{\c{c}}alves, Gil},
+    booktitle={Eclipse Conference on Security, Artificial Intelligence, and Modeling for the Next Generation Internet of Things (Eclipse SAM IoT)},
+    year={2020},
+    pages = {63--71},
+    url = {http://ceur-ws.org/Vol-2739/#paper_9}
+}
+```
