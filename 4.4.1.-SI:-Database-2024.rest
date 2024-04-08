@@ -67,31 +67,6 @@ Python String Format
 
 |
 
-Insert JSON Sample Values
-.........................
 
-Therefore, to insert the JSON pressing sample, the SQL statement would be:
-
-Standard Format
-+++++++++++++++
-
-```sql
-INSERT INTO "PRESSING_SAMPLES" (carriage_speed, cycle_time, high_pressure_input_time, lower_plate_temperature, lowering_time, pressure, upper_plate_temperature) VALUES (%s,%s,%s,%s,%s,%s,%s);
-```
-
-Python String Format
-++++++++++++++++++++
-  
-```python
-'INSERT INTO "PRESSING_SAMPLES" (\
-    carriage_speed, \
-    cycle_time, \
-    high_pressure_input_time, \
-    lower_plate_temperature, \
-    lowering_time, \
-    pressure, \
-    upper_plate_temperature \
-) VALUES (%s,%s,%s,%s,%s,%s,%s)' 
-```
 
 
