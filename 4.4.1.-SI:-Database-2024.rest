@@ -21,14 +21,14 @@ The data that we want to store in this database has the JSON file format with th
 
 ```python
 {
-    "timestamp": '2024-04-08 18:36:31.581777',
-    "carriageSpeed": 123.456,
-    "cycleTime": 123.456,
-    "highPressureInputTime": 123.456,
-    "lowerPlateTemperature": 123.456,
-    "loweringTime": 123.456,
-    "pressure": 123.456,
-    "upperPlateTemperature": 123.456,
+    "timestamp": '2024-04-09 12:46:58',
+    "carriageSpeed": 2200.3,
+    "cycleTime": 56.903,
+    "highPressureInputTime": 10.812,
+    "lowerPlateTemperature": 188.382,
+    "loweringTime": 20.662,
+    "pressure": 402.17,
+    "upperPlateTemperature": 185.233,
 }
 ```
 
