@@ -44,7 +44,7 @@ Standard Format
 +++++++++++++++
 
 ```sql
-CREATE TABLE IF NOT EXISTS "PRESSING_SAMPLES" ("id" serial, "timestamp" timestamp, "carriage_speed" float, "cycle_time" float, "high_pressure_input_time" float, "lower_plate_temperature" float, "lowering_time" float, "pressure" float, "upper_plate_temperature" float);
+CREATE TABLE IF NOT EXISTS "PRESSING_SAMPLES" ("id" serial primary key, "timestamp" timestamp, "carriage_speed" float, "cycle_time" float, "high_pressure_input_time" float, "lower_plate_temperature" float, "lowering_time" float, "pressure" float, "upper_plate_temperature" float);
 ```
 
 Python String Format
@@ -52,7 +52,7 @@ Python String Format
 
 ```python
 'CREATE TABLE IF NOT EXISTS "PRESSING_SAMPLES" (\
-           "id" serial, \
+           "id" serial primary key, \
            "timestamp" timestamp, \
            "carriage_speed" float, \
            "cycle_time" float, \
